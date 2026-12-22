@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul li:first-child{
+            background-color: lightcoral;
+            color: gray;
+        }
+        ul li:last-child{
+            background-color: aqua;
+        }
+        ul li:nth-child(4){
+            background-color: lawngreen;
+        }
+        ul li:nth-child(even){
+            background-color: lightgray;
+        }
+        ul li:nth-child(odd){
+            background-color: lightcoral;
+        }
+        ul li:nth-last-child(1){
+            background-color: aquamarine;
+        }
+        .main{
+            height: 200px;
+            width: 200px;
+            border: 2px solid;
+            transition: 1s;
+        }
+        .main:hover{
+            background-color: lightcoral;
+            transform: translate(100px,100px);
+        }
+        input{
+            margin-top: 20px;
+        }
+        input:focus{
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- :  - class
+    :: - element  -->
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Home</li>
+        <li>shubham</li>
+        <li>Home</li>
+        <li>sujal</li>
+        <li>Home</li>
+        <li>ketan</li>
+        <li>varj</li>
+        <li>Home</li>
+    </ul>
+
+    <!-- hover : prenet to prenet
+        prenet to child 
+    -->
+    <div class="main">
+
+    </div>
+
+    <input type="text" placeholder="enter " name="" id="">
+
+</body>
+</html>
