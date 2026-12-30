@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 250px;
+            width: 380px;
+            border: 1px solid;
+            overflow: hidden;
+        }
+        .img{
+            height: 250px;
+            width: 400px;
+            border: 2px solid;
+            background: url("https://demo.w3layouts.com/demos_new/template_demo/20-06-2017/elite_shoppy-demo_Free/1660570665/web/images/bottom1.jpg");
+            background-size: 100% 100%;
+            transform: translateX(-10px);
+            transition: .6s;
+        }
+        .border{
+            height: 200px;
+            width: 320px;
+            border: 2px solid white;
+            margin: 25px auto;
+            color: white;
+            font-size: 30px;
+            letter-spacing: 5px;
+            text-align: right;
+            line-height: 200px;
+            transform: translateX(-10px);
+            transition: .6s;
+            opacity: 0;
+        }
+        .main:hover .img{
+            transform: translateX(0px);
+        }
+        .main:hover .border{
+            transform: translateX(0px);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="img">
+        <div class="border">
+            New Arrivals
+        </div>
+    </div>
+    </div>
+</body>
+</html>
